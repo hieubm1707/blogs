@@ -7,6 +7,7 @@
     "dev": "vitepress --open",
     "cms:proxy": "npx decap-server",
     "build": "vitepress build",
+    "cv": "node scripts/build-cv.mjs",
     "serve": "vitepress serve",
     "preview": "vitepress preview"
   },

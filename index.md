@@ -4,22 +4,22 @@ pageType: cv
 status: 'Software engineer · Open to interesting conversations'
 name: 'Bùi Minh Hiếu'
 headline: 'Software Engineer'
-bio: 'Software Engineer focused on backend development, with a solid background in mobile and Flutter. I build and run the backend behind the customer apps of a beauty-services company, and I care about systems that are performant, highly available, scalable and secure. I also enjoy writing about what I learn along the way.'
+bio: 'Software Engineer with 6+ years of software development experience, focused on backend development, with a solid background in mobile and Flutter. I build and run the backend behind the customer apps of a beauty-services company, and I care about systems that are performant, highly available, scalable and secure. I also enjoy writing about what I learn along the way.'
 location: 'Ho Chi Minh City, Vietnam'
 email: 'hieubm1707@gmail.com'
+phone: '+84 337 360 984'
 github: 'https://github.com/hieubm1707'
 linkedin: 'https://www.linkedin.com/in/bmhieeus/'
+cvLink: '/cv.pdf'
 avatar: '/images/avatar.png'
 
 highlights:
-  - value: '4+ years'
-    label: 'Professional experience'
+  - value: '6+ years'
+    label: 'Software development'
   - value: '20M+'
     label: 'Rows in a table I optimized'
   - value: '~100 ms'
     label: 'API lookups after optimization'
-  - value: '10+'
-    label: 'Projects delivered'
 
 experiences:
   - role: 'Software Engineer (Backend)'
@@ -75,11 +75,11 @@ experiences:
 skillGroups:
   - category: 'Backend'
     icon: '⚙️'
-    items: [TypeScript, JavaScript, Node.js, NestJS, Dart Frog, Ruby (Chatwoot), RESTful APIs, Microservices, Socket.IO, LiveKit, Cron jobs]
+    items: [TypeScript, JavaScript, Node.js, NestJS, Express.js, Dart Frog, Ruby (Chatwoot), RESTful APIs, Microservices, Socket.IO, WebSocket, LiveKit, Cron jobs]
 
   - category: 'Mobile'
     icon: '📱'
-    items: [Flutter, Flutter Web, Dart, Java, Kotlin, Android, React, Zalo Mini App SDK, Firebase (FCM, Crashlytics)]
+    items: [Flutter, Flutter Web, Dart, Java, Kotlin, Android, C#, Xamarin, React, Zalo Mini App SDK, Firebase (FCM, Crashlytics)]
 
   - category: 'Databases & Caching'
     icon: '🗄️'
@@ -208,6 +208,11 @@ education:
     school: 'University of Information Technology (UIT)'
     period: '2018 - 2022'
     description: 'Vice President of the university Student Association.'
+    projects:
+      - 'Golearn Mobile App: built in Java with Firebase, designed in Figma.'
+      - 'ChoTech E-commerce Mobile App: built in C# on Xamarin with the MVVM pattern.'
+      - 'A reusable base Node.js server with Express.js and MongoDB.'
+      - 'Discord clone: rebuilt the Discord UI and a real-time chat system with Express.js, MongoDB and WebSocket.'
 
 certifications:
   - title: 'TOEIC 665'

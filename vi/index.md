@@ -4,22 +4,22 @@ pageType: cv
 status: 'Software engineer · Sẵn sàng cho những cuộc trò chuyện thú vị'
 name: 'Bùi Minh Hiếu'
 headline: 'Software Engineer'
-bio: 'Kỹ sư phần mềm tập trung vào backend, với nền tảng vững về mobile và Flutter. Tôi xây dựng và vận hành backend cho các ứng dụng khách hàng của một công ty dịch vụ làm đẹp, và luôn quan tâm đến những hệ thống hiệu năng cao, sẵn sàng cao, dễ mở rộng và an toàn. Tôi cũng thích viết lại những gì mình học được trên hành trình đó.'
+bio: 'Kỹ sư phần mềm với hơn 6 năm kinh nghiệm phát triển phần mềm, tập trung vào backend và có nền tảng vững về mobile và Flutter. Tôi xây dựng và vận hành backend cho các ứng dụng khách hàng của một công ty dịch vụ làm đẹp, và luôn quan tâm đến những hệ thống hiệu năng cao, sẵn sàng cao, dễ mở rộng và an toàn. Tôi cũng thích viết lại những gì mình học được trên hành trình đó.'
 location: 'TP. Hồ Chí Minh, Việt Nam'
 email: 'hieubm1707@gmail.com'
+phone: '+84 337 360 984'
 github: 'https://github.com/hieubm1707'
 linkedin: 'https://www.linkedin.com/in/bmhieeus/'
+cvLink: '/cv-vi.pdf'
 avatar: '/images/avatar.png'
 
 highlights:
-  - value: '4+ năm'
-    label: 'Kinh nghiệm làm việc'
+  - value: '6+ năm'
+    label: 'Phát triển phần mềm'
   - value: '20M+'
     label: 'Dòng dữ liệu trong bảng tôi đã tối ưu'
   - value: '~100 ms'
     label: 'Thời gian truy vấn API sau tối ưu'
-  - value: '10+'
-    label: 'Dự án đã triển khai'
 
 experiences:
   - role: 'Software Engineer (Backend)'
@@ -75,11 +75,11 @@ experiences:
 skillGroups:
   - category: 'Backend'
     icon: '⚙️'
-    items: [TypeScript, JavaScript, Node.js, NestJS, Dart Frog, Ruby (Chatwoot), RESTful APIs, Microservices, Socket.IO, LiveKit, Cron jobs]
+    items: [TypeScript, JavaScript, Node.js, NestJS, Express.js, Dart Frog, Ruby (Chatwoot), RESTful APIs, Microservices, Socket.IO, WebSocket, LiveKit, Cron jobs]
 
   - category: 'Mobile'
     icon: '📱'
-    items: [Flutter, Flutter Web, Dart, Java, Kotlin, Android, React, Zalo Mini App SDK, Firebase (FCM, Crashlytics)]
+    items: [Flutter, Flutter Web, Dart, Java, Kotlin, Android, C#, Xamarin, React, Zalo Mini App SDK, Firebase (FCM, Crashlytics)]
 
   - category: 'Cơ sở dữ liệu & Caching'
     icon: '🗄️'
@@ -208,6 +208,11 @@ education:
     school: 'Trường Đại học Công nghệ Thông tin (UIT)'
     period: '2018 - 2022'
     description: 'Phó Chủ tịch Hội Sinh viên trường.'
+    projects:
+      - 'Golearn Mobile App: xây dựng bằng Java với Firebase, thiết kế trên Figma.'
+      - 'ChoTech E-commerce Mobile App: xây dựng bằng C# trên nền tảng Xamarin theo mô hình MVVM.'
+      - 'Base server Node.js dùng lại được, xây dựng với Express.js và MongoDB.'
+      - 'Discord clone: dựng lại giao diện Discord và hệ thống chat thời gian thực với Express.js, MongoDB và WebSocket.'
 
 certifications:
   - title: 'TOEIC 665'

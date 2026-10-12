@@ -28,6 +28,7 @@ pnpm install
 pnpm dev          # dev server, tự mở trình duyệt
 pnpm build        # build ra .vitepress/dist
 pnpm preview      # xem thử bản build
+pnpm cv           # xuất lại public/cv.pdf và public/cv-vi.pdf từ CV (cần Chrome trên máy)
 ```
 
 ### Soạn bài bằng CMS trên máy
@@ -119,6 +120,8 @@ Toàn bộ nội dung CV nằm trong **frontmatter** của `index.md` (tiếng A
 | `projects[]` | `name`, `period`, `description`, `github`, `link`, `highlights[]`, `techs[]` |
 | `education[]` | `degree`, `school`, `period`, `description` |
 | `certifications[]` | `title`, `issuer`, `year` |
+
+File PDF tải về (`cvLink`) được sinh từ chính YAML này bằng `pnpm cv`. Sửa CV xong thì chạy `pnpm cv` rồi commit hai file PDF trong `public/`, vì Netlify không tự tạo PDF.
 
 ## Deploy lên Netlify
 

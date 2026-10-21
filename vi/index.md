@@ -4,7 +4,7 @@ pageType: cv
 status: 'Software engineer · Sẵn sàng cho những cuộc trò chuyện thú vị'
 name: 'Bùi Minh Hiếu'
 headline: 'Software Engineer'
-bio: 'Kỹ sư phần mềm với hơn 6 năm kinh nghiệm phát triển phần mềm, tập trung vào backend và có nền tảng vững về mobile và Flutter. Tôi xây dựng và vận hành backend cho các ứng dụng khách hàng của một công ty dịch vụ làm đẹp, và luôn quan tâm đến những hệ thống hiệu năng cao, sẵn sàng cao, dễ mở rộng và an toàn. Tôi cũng thích viết lại những gì mình học được trên hành trình đó.'
+bio: 'Kỹ sư phần mềm với hơn 5 năm kinh nghiệm phát triển phần mềm, tập trung vào backend và có nền tảng vững về mobile và Flutter. Tôi xây dựng và vận hành backend cho các ứng dụng khách hàng của một công ty dịch vụ làm đẹp, và luôn quan tâm đến những hệ thống hiệu năng cao, sẵn sàng cao, dễ mở rộng và an toàn. Tôi cũng thích viết lại những gì mình học được trên hành trình đó.'
 location: 'TP. Hồ Chí Minh, Việt Nam'
 email: 'hieubm1707@gmail.com'
 phone: '+84 337 360 984'
@@ -14,7 +14,7 @@ cvLink: '/cv-vi.pdf'
 avatar: '/images/avatar.png'
 
 highlights:
-  - value: '6+ năm'
+  - value: '5+ năm'
     label: 'Phát triển phần mềm'
   - value: '20M+'
     label: 'Dòng dữ liệu trong bảng tôi đã tối ưu'

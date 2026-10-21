@@ -4,7 +4,7 @@ pageType: cv
 status: 'Software engineer · Open to interesting conversations'
 name: 'Bùi Minh Hiếu'
 headline: 'Software Engineer'
-bio: 'Software Engineer with 6+ years of software development experience, focused on backend development, with a solid background in mobile and Flutter. I build and run the backend behind the customer apps of a beauty-services company, and I care about systems that are performant, highly available, scalable and secure. I also enjoy writing about what I learn along the way.'
+bio: 'Software Engineer with 5+ years of software development experience, focused on backend development, with a solid background in mobile and Flutter. I build and run the backend behind the customer apps of a beauty-services company, and I care about systems that are performant, highly available, scalable and secure. I also enjoy writing about what I learn along the way.'
 location: 'Ho Chi Minh City, Vietnam'
 email: 'hieubm1707@gmail.com'
 phone: '+84 337 360 984'
@@ -14,7 +14,7 @@ cvLink: '/cv.pdf'
 avatar: '/images/avatar.png'
 
 highlights:
-  - value: '6+ years'
+  - value: '5+ years'
     label: 'Software development'
   - value: '20M+'
     label: 'Rows in a table I optimized'

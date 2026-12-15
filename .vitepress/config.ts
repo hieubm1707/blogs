@@ -11,7 +11,7 @@ export default defineConfig({
   // VitePress' built-in dark mode follows the OS preference; the site uses its
   // own light-by-default toggle instead (theme/theme.ts, ThemeToggle.vue)
   appearance: false,
-  srcExclude: ['README.md', 'CLAUDE.md', 'cv.md'],
+  srcExclude: ['README.md', 'CLAUDE.md', 'cv.md', 'docs/**'],
   locales: {
     root: { label: 'English', lang: 'en-US' },
     vi: {

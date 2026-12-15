@@ -38,7 +38,7 @@ There are no tests and no linter. To verify a change, run `pnpm build`: it fails
 - **RSS**: `.vitepress/genFeed.ts` runs as the `buildEnd` hook and writes one feed per locale: `feed.rss` and `vi/feed.rss`.
 - **Styling**: Tailwind 3 through `postcss.config.js`. Its `content` glob only scans `./.vitepress/theme/**/*.vue`, so classes used anywhere else get purged. The accent color is emerald.
 - **Light/dark theme**: light by default. Tailwind uses `darkMode: 'class'`, so `dark:` classes apply when `<html>` has the `dark` class. VitePress' own dark mode is off (`appearance: false`) because it follows the OS preference. Instead, `theme/theme.ts` provides an inline head script (added in `config.ts`) that sets `dark` before first paint when `localStorage.theme === 'dark'`, and `ThemeToggle.vue` in the header toggles the class and stores the choice. Never use `@media (prefers-color-scheme: dark)` in CSS; scope dark styles with `.dark` instead.
-- **`srcExclude`** in `config.ts` keeps `README.md`, `CLAUDE.md` and `cv.md` (the raw source text of the CV) out of the build. Without it they become pages, fall through to `Article.vue`, and crash the build (the post lookup returns `undefined`). Any new root-level `.md` file that is not a page must be added there.
+- **`srcExclude`** in `config.ts` keeps `README.md`, `CLAUDE.md`, `cv.md` (the raw source text of the CV) and `docs/**` (long drafts of posts, gitignored but still on disk) out of the build. Without it they become pages, fall through to `Article.vue`, and crash the build (the post lookup returns `undefined`). Any new root-level `.md` file that is not a page must be added there.
 - **`cleanUrls: true`** means pages are served without `.html`.
 
 ## CMS and deploy

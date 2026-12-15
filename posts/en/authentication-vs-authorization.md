@@ -1,6 +1,6 @@
 ---
 title: Authentication vs Authorization
-date: 2026-10-12
+date: 2023-09-15
 ---
 Authentication and authorization sound alike and usually show up together, but they answer two different questions: **who are you?** and **what are you allowed to do?** These are my notes from a back-end course on Coursera, rewritten in my own words.
 

@@ -1,6 +1,6 @@
 ---
 title: Phân biệt Authentication và Authorization
-date: 2026-10-12
+date: 2023-09-15
 ---
 Authentication (xác thực) và authorization (phân quyền) nghe na ná nhau và thường đi cùng nhau, nhưng trả lời hai câu hỏi khác nhau: **bạn là ai?** và **bạn được phép làm gì?** Đây là ghi chú của mình từ một khoá học back-end trên Coursera, viết lại theo cách hiểu của mình.
 

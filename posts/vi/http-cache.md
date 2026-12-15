@@ -1,6 +1,6 @@
 ---
 title: 'HTTP Cache: nguyên lý hoạt động và cách tích hợp'
-date: 2026-10-21
+date: 2024-01-17
 ---
 Khi tìm hiểu cách áp dụng HTTP cache cho một backend Express, câu hỏi đầu tiên của mình là: server gọi `res.setHeader('Cache-Control', 'public, max-age=3600')` rồi thì client có phải cấu hình gì mới cache được không? Câu trả lời là không, và để hiểu vì sao thì cần nắm rõ **ai lưu cache, ai ra lệnh**. Bài này ghi lại nguyên lý hoạt động, ưu nhược điểm và một ví dụ tích hợp với server TypeScript (Express) và client JavaScript.
 

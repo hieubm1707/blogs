@@ -1,6 +1,6 @@
 ---
 title: JSON Web Token
-date: 2026-09-18
+date: 2023-11-08
 ---
 ### Access Token
 

@@ -1,6 +1,6 @@
 ---
 title: 'HTTP Caching: How It Works and How to Use It'
-date: 2026-10-21
+date: 2024-01-17
 ---
 While looking into HTTP caching for an Express backend, my first question was: once the server calls `res.setHeader('Cache-Control', 'public, max-age=3600')`, does the client need to configure something before the API gets cached? It does not, and to see why, you need to know **who stores the cache and who gives the orders**. This post covers how HTTP caching works, its pros and cons, and an integration example with a TypeScript (Express) server and a JavaScript client.
 
